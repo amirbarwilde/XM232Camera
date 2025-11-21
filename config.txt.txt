@@ -1,0 +1,13 @@
+Manufacturer: H264
+Model: XM232_X6S-WEQ-H_8M
+CAMERA_IP = '192.168.1.179'
+MEDIA_PORT = 34567
+ONVIF_PORT = 8899
+HTTP_PORT = 80  
+RTSP_PORT = 554
+CAMERA_USER = 'dthr'
+CAMERA_PASS = 'yf3hxr'
+router connection:
+ROUTER_USER = 'admin'  
+ROUTER_PASS = 'admin'
+MAC_ADDRESS = '00:12:34:97:20:c7'
